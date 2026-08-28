@@ -1,0 +1,11 @@
+length=3
+breadth=6
+area=length*breadth
+print("Area:",area)
+a,b,c=3,5,7
+print(a,b,c)
+print(a)
+print(b)
+print(c)
+i,n=8
+print(i,n)

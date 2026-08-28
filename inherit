@@ -1,0 +1,16 @@
+class Mobile:
+    def ringtone(self):
+        print("Ringing")
+    def camera(self):
+        print("photo")
+class Samsung(Mobile):        
+    def quality(self):
+        print("good camera quality")
+class newversion(Samsung):
+    def version(self):
+        print("samsung M13 6G")
+ob=newversion()
+ob.ringtone()
+ob.camera()
+ob.quality()
+ob.version()
